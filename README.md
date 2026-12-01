@@ -85,7 +85,7 @@ Assets/
     Graficos/                 assets de URP (los crea ConfigurarGraficos.cs)
     Tests/                    pruebas automáticas (Test Runner)
 Herramientas/                 scripts de Blender para los personajes y animaciones
-Grabaciones/                  partidos grabados con R (vídeo + verdad.csv)
+Grabaciones/                  partidos grabados con R (vídeo + verdad.csv); se crea al grabar y no se sube al repo
 docs/                         documentación
 ```
 
@@ -98,6 +98,11 @@ docs/                         documentación
 - [docs/ampliar.md](docs/ampliar.md): cómo añadir una pista, un rival o un personaje nuevo.
 
 Todo el código está comentado en español.
+
+## Créditos
+
+- Personajes: [Mixamo](https://www.mixamo.com) (Adobe). Sus archivos no están en el repositorio por su licencia.
+- Tenista propio, animaciones (generadas con los scripts de `Herramientas/`), código, pistas, sonidos (sintetizados por código) y capturas: hechos por nosotros.
 
 ## Pruebas
 

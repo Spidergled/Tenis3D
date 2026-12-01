@@ -89,11 +89,17 @@ Los modelos, animaciones y CSV se cargan con `Resources.Load` por nombre, por es
 | `Capturas` | F9: captura de pantalla a la carpeta `Capturas/`. |
 | `ProbarJuez` | F8: el juez baja a revisar una marca (para enseñarlo en la demo). |
 
+### Pruebas (`Assets/TenisReplay/Tests`)
+
+| Script | Qué hace |
+|---|---|
+| `PruebasTenis` | Pruebas de modo edición (Test Runner): marcador, líneas, ojo de halcón, que el tiro llega donde se apunta y pasa la red, y el bote de cada superficie. |
+
 ## Dónde se guarda cada cosa
 
 - **PlayerPrefs**: opciones, progreso del torneo, monedas, compras y récords.
 - **`Application.persistentDataPath`**: `historial.json` y la carpeta `fotos/` con las fotos de victorias.
-- **`Grabaciones/`** (en la carpeta del proyecto): los `verdad_*.csv` y los vídeos generados.
+- **`Grabaciones/`** (en la carpeta del proyecto): los `verdad_*.csv` y los vídeos generados. No se sube al repositorio (está en el `.gitignore`).
 
 ## Convenciones
 

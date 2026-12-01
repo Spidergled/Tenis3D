@@ -51,6 +51,8 @@ El juego también sirve para probar el tracker, porque en Unity sabemos la posic
 2. Al terminar, en el menú, **GENERAR VÍDEO** vuelve a reproducir esa partida fotograma a fotograma (`GeneradorVideo.cs`) y el Recorder guarda `partida_<fecha>.mp4` a 30 fps.
 3. Ese vídeo se pasa por `tenis_cv` y con `comparar.py` se compara su `posiciones.csv` con `verdad.csv`: sale el error del tracker en centímetros.
 
+En nuestra prueba salió un error medio de **34 cm en el jugador cercano y 45 cm en el del fondo**. Tiene sentido que al fondo sea mayor: allí cada píxel del vídeo abarca más metros de pista.
+
 Lo hicimos en dos pasos porque grabar el vídeo mientras se juega hacía que todo fuera a tirones. Esto solo funciona dentro del editor de Unity, porque el Recorder no existe en un ejecutable.
 
 ## Añadir un partido nuevo
