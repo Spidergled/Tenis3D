@@ -1,0 +1,25 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+.vs/
+.vscode/
+
+# Clave de OpenAI (¡nunca a GitHub!)
+openai_key.txt
+
+# Personajes de Mixamo: su licencia no permite compartir los archivos
+/Assets/TenisReplay/Resources/Personajes/
+/Assets/TenisReplay/Resources/Personajes.meta
+
+# Capturas de pantalla del editor (F9)
+/[Cc]apturas/
+
+# Vídeos y CSV de las partidas grabadas para OpenCV (pesan y se generan jugando)
+/[Gg]rabaciones/
